@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Open Sans', sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: #ffffff;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background-color: rgba(0, 0, 0, 0.6);
+  padding: 3rem 4rem;
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.6);
+  width: 100%;
+  max-width: 500px;
+}
+
+h1 {
+  font-size: 2.2rem;
+  margin-bottom: 1rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #00ffcc;
+}
+
+#capital {
+  font-weight: 700;
+  font-size: 1.6rem;
+  color: #00ffcc;
+}
+
+img#flag {
+  width: 120px;
+  height: auto;
+  margin: 1rem 0;
+  border-radius: 8px;
+  border: 2px solid #00ffcc;
+  box-shadow: 0 0 20px #00ffcc50;
+}
+
+input, button {
+  padding: 0.8rem 1rem;
+  margin-top: 1rem;
+  border-radius: 8px;
+  border: none;
+  font-size: 1rem;
+}
+
+input {
+  width: 70%;
+  max-width: 300px;
+  text-align: center;
+  outline: none;
+}
+
+button {
+  background-color: #00ffcc;
+  color: #0f2027;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-left: 0.5rem;
+}
+
+button:hover {
+  background-color: #00ddb3;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(0,255,204,0.4);
+}
+
+#feedback {
+  margin-top: 1rem;
+  font-size: 1.2rem;
+  min-height: 1.5rem;
+  transition: all 0.3s ease;
+}
+
+.correct {
+  color: #00ffcc;
+}
+
+.wrong {
+  color: #ff4d4d;
+}
+
+.scoreboard {
+  margin-top: 1rem;
+  display: flex;
+  justify-content: space-around;
+  font-size: 1rem;
+}
+
+.scoreboard span {
+  font-weight: bold;
+  color: #00ffcc;
+}
+
+#wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
